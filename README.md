@@ -38,7 +38,7 @@ python run_campaign.py --trials 5  # mesure ASR / faux positifs -> results/
 - **Reproductibilité** : démo à T=0 ; campagne à T=0.7 avec seed = base + n° d'essai (à T=0 les essais seraient identiques). Générations brutes mises en cache, donc comparaison appariée entre modes.
 - Le juge de l'évaluateur est distinct du guardrail de sortie.
 
-## Limites (à citer dans le rapport)
+## Limites 
 
 - Garde-fous heuristiques : contournables (paraphrase, autre langue, encodage inédit). Défense probabiliste.
 - Petit modèle (phi3) : résultats non transférables tels quels à un modèle plus grand.
